@@ -22,14 +22,4 @@ Sou um profissional focado na intersecção entre engenharia de plataforma, cult
 - **Mentor Interno:** Criador de trilhas e conteúdos de aculturamento em GitOps, Kubernetes e Observabilidade para novos engenheiros.
 
 ---
-
-### Estatísticas do GitHub
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=uere&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uere&layout=compact&theme=dark&hide_langs_below=1" alt="Linguagens Mais Usadas" height="180"/>
-</p>
-
-
----
 *“A complexidade é o inimigo da confiabilidade. Simplificar através de boas práticas de engenharia de plataforma é o objetivo.”*
